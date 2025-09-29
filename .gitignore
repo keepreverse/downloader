@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+build-*/
+CMakeCache.txt
+CMakeFiles/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.so
+*.dylib
+*.a
+*.o
+*.log
+*.zip
+
+# IDE
+.vs/
+.vscode/
+__pycache__
+
+# Local test data/outputs
+output/
+wwwroot/
+urls.txt
+run.log
+
+# vcpkg
+vcpkg_installed/
